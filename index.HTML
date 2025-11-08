@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>CatchyCart</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <h1>CatchyCart</h1>
+    <button id="view-cart">🛒 View Basket (<span id="cart-count">0</span>)</button>
+  </header>
+
+  <main>
+    <section id="product-section">
+      <!-- Products will be injected here -->
+    </section>
+
+    <section id="add-product">
+      <h2>Add New Product</h2>
+      <input type="text" id="new-name" placeholder="Product Name" />
+      <input type="text" id="new-desc" placeholder="Description" />
+      <input type="number" id="new-price" placeholder="Price (£)" />
+      <input type="text" id="new-img" placeholder="Image URL" />
+      <button onclick="addNewProduct()">Add Product</button>
+    </section>
+  </main>
+
+  <div id="checkout-modal" class="hidden">
+    <div class="modal-content">
+      <h2>Your Basket</h2>
+      <ul id="cart-items"></ul>
+      <p>Total: £<span id="cart-total">0.00</span></p>
+      <button onclick="closeCheckout()">Close</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
